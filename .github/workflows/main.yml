@@ -101,6 +101,3 @@ jobs:
           while ($true) {
               Start-Sleep -Seconds 300
           }
-
-
-join telegram @leakhunter00
